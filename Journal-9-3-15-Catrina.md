@@ -1,0 +1,1 @@
+In order to hack into something or solve coding, you of course have to look at the problem in every way possible and see what can be done to solve the problem. work around what you need to do and knows whats that you can make it do what you want it what you can type in to make it do what you want it to do.
